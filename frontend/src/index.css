@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+:root{
+  font-family: Lato;
+  background-color: #6488e9;
+  letter-spacing: 2px;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none; 
+  scrollbar-width: none;     
+}
+
+@keyframes flow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-flow {
+  animation: flow 10s ease-in-out infinite;
+  background-size: 600% 600%;
+}
+
+.calm-mode {
+  transition: all 0.5s ease;
+}
+
+.calm-mode body {
+  background-color: #4a6ac0; 
+}
+
+.calm-mode .content-area {
+  filter: brightness(0.85) contrast(0.9);
+}
+
+.calm-mode h1, 
+.calm-mode h2, 
+.calm-mode h3 {
+  text-shadow: none;
+}
+
+.audio-description-enabled [aria-label]:hover::after {
+  content: attr(aria-label);
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+  font-size: 0.75rem;
+  white-space: nowrap;
+  z-index: 1000;
+  pointer-events: none;
+}
+
+*, *::before, *::after {
+  transition: all 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.2s ease-out forwards;
+}

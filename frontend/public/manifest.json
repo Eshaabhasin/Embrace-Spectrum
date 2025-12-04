@@ -1,0 +1,16 @@
+{
+  "name": "Embrace Spectrum",
+  "short_name": "Embrace Spectrum",
+  "description": "Embrace Spectrum Application",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
